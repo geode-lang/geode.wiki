@@ -1,0 +1,1 @@
+Welcome to the geode wiki, the primary source for language documentation.
