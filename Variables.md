@@ -1,0 +1,1 @@
+Variables in Geode are strongly typed. This means that they must have a type known at declaration time.
